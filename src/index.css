@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body {
+  background: linear-gradient(to bottom, #000000, #050816);
+}
+html {
+  scroll-behavior: smooth;
+}
